@@ -1,6 +1,7 @@
 ### Welcome to the R_LinearRegression_NBAdata wiki
 
 ## Load NBA training data in R
+Plot b/w Points and Wins shows that our dependent variable is linearly dependent on our independent variables....so a linear model would be a best fit
 Make a linear model for dependentvariable PTS (points scored by team) and independentvariable(all)
 Check the probability of coefficient being close to zero
 Check R square value by removing independent variables
